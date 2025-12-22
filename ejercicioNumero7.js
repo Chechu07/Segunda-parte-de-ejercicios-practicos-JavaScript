@@ -2,12 +2,26 @@
 // Mostrar la cantidad más baja de fallas.
 
 
-let defects = [12, 4, 7, 2, 15, 3, 10];
-let lowestAmount = defects[0]
+// let defects = [12, 4, 7, 2, 15, 3, 10];
+// let lowestAmount = defects[0]
 
-for(let i = 0; i < defects.length; i++) {
-   if(defects[i] < lowestAmount) {
-    lowestAmount = defects[i]
+// for(let i = 0; i < defects.length; i++) {
+//    if(defects[i] < lowestAmount) {
+//     lowestAmount = defects[i]
+//    }
+// }
+// console.log('La cantidad mas baja de fallas es: ', lowestAmount);
+
+let defects = [12, 4, 7, 2, 15, 3, 10];
+
+function calculateDefects() {
+  let  minimumFailures = defects[0]
+
+  for(let i = 0; i < defects.length; i++) {
+   if(defects[i] < minimumFailures) {
+      minimumFailures = defects[i]
    }
+  }
+  return minimumFailures
 }
-console.log('La cantidad mas baja de fallas es: ', lowestAmount);
+console.log('La cantidad más baja de fallas es:', calculateDefects())
