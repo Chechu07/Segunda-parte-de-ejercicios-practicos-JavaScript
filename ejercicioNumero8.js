@@ -15,13 +15,13 @@
 let calories = [300, 520, 450, 290, 610, 480];
 
 function calculateCalories() {
-  let caloriasSuperadas = 0
+  let caloriesExceeded = 0
 
   for (let i = 0; i < calories.length; i++) {
     if(calories[i] > 400) {
-       caloriasSuperadas += 1
+       caloriesExceeded += 1
     }
   }
-  return caloriasSuperadas
+  return caloriesExceeded
 }
 console.log('Clases que superaron 400 calorias',calculateCalories());
